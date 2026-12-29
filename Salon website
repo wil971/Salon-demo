@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow & Crown Salon | Nairobi</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #faf7f5; color: #2b211f; line-height: 1.6; }
+    header { background: #3b2322; color: #fff; text-align: center; padding: 2.5rem 1rem; }
+    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { color: #f1dcd4; margin-bottom: 1.2rem; }
+    .btn {
+      display: inline-block;
+      background: #25d366;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.85rem 1.5rem;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+    section { max-width: 720px; margin: 1.5rem auto; padding: 1.2rem; }
+    h2 { color: #3b2322; margin-bottom: 1rem; border-bottom: 2px solid #e6d3cb; padding-bottom: 0.3rem; }
+    .card {
+      background: #fff;
+      border: 1px solid #ece0da;
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .price { font-weight: bold; color: #3b2322; }
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      background: #f1e6e1;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+    footer strong { color: #3b2322; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Glow & Crown Salon</h1>
+    <p>Braids • Locs • Nails • Makeup — Nairobi</p>
+    <a class="btn" href="https://wa.me/254700000000?text=Hello%2C%20I%20would%20like%20to%20book%20a%20salon%20appointment." target="_blank">
+      Book on WhatsApp
+    </a>
+  </header>
+
+  <section>
+    <h2>Services & Prices</h2>
+    <div class="card"><span>Knotless Braids</span><span class="price">KES 2,500</span></div>
+    <div class="card"><span>Gel Manicure</span><span class="price">KES 800</span></div>
+    <div class="card"><span>Soft Glam Makeup</span><span class="price">KES 2,000</span></div>
+    <div class="card"><span>Loc Retouch</span><span class="price">KES 1,500</span></div>
+  </section>
+
+  <section>
+    <h2>Visit Us</h2>
+    <p>Open Mon – Sun: 8:00 AM – 7:00 PM</p>
+    <p>Location: Nairobi (Add exact street / landmark here)</p>
+    <p style="margin-top: 1rem;">
+      <a class="btn" href="https://wa.me/254700000000?text=Hi%2C%20where%20is%20your%20salon%20located%3F" target="_blank">
+        Chat on WhatsApp
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Glow & Crown Salon</p>
+    <p>Website built by <strong>William Karimi</strong></p>
+  </footer>
+
+</body>
+</html>
